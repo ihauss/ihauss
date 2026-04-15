@@ -35,6 +35,7 @@ I build **production-ready computer vision systems** — from deep learning mode
 * Multi-camera pipelines (5+ streams, CPU-constrained environments)
 * Object detection & classification in industrial settings
 * High-throughput video processing
+* Innovation award ArcelorMittal Europe winning project
 
 ### 🤖 AI Models
 
